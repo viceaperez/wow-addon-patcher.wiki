@@ -39,4 +39,5 @@ with Node 20 and 22. On Windows the tests use real junctions.
   user's config and store. Tests use generated fixtures only.
 - Byte-exact handling of addon files: the vendor repos use `core.autocrlf=false`; never normalise line endings.
 - Every change comes with a test in `test/`, and `npm test` must pass on Windows and Linux.
-- Update the [wiki](Home) and `CHANGELOG.md` in the same change.
+- Update the documentation (the `wiki/` folder; it is published to this wiki on merge) and `CHANGELOG.md` in the
+  same change. Don't edit the wiki on GitHub: the next publish overwrites it.
